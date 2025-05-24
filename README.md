@@ -1,6 +1,6 @@
 # UtilsBot+ Wiki
 
-Welcome to the comprehensive documentation and wiki for **UtilsBot+** - a powerful Discord utility bot built with modern Python and discord.py.
+Welcome to the documentation and wiki for **UtilsBot+** - a powerful Discord utility bot built with modern Python and discord.py.
 
 ## 📚 Documentation Overview
 
