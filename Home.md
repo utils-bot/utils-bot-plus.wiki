@@ -24,6 +24,8 @@ New to UtilsBot+? Start here:
 - **[2. Getting Started](2.%20Getting-Started)** - Step-by-step installation guide
 - **[5. Configuration Guide](05.%20Configuration-Guide)** - Environment setup and customization
 - **[6. Deployment Guide](06.%20Deployment-Guide)** - Production deployment options
+- **[16. Docker Automated Setup Guide](16.%20Docker-Automated-Setup-Guide)** - Automated Docker deployment for hosting services
+- **[17. Hosting Service Deployment Guide](17.%20Hosting-Service-Deployment-Guide)** - Deploy to Render, Railway, Heroku, and other services
 - **[11. Security Guide](11.%20Security-Guide)** - Security features and best practices
 
 ### 💻 For Developers
@@ -31,6 +33,7 @@ New to UtilsBot+? Start here:
 - **[8. Architecture Overview](08.%20Architecture-Overview)** - System design and components
 - **[9. Database Schema](09.%20Database-Schema)** - Database structure and models
 - **[10. API Integrations](10.%20API-Integrations)** - External service integrations
+- **[15. Secure Code Execution Guide](15.%20Secure-Code-Execution-Guide)** - Code execution features and file upload capabilities
 
 ## ✨ Key Features
 
